@@ -1,3 +1,7 @@
+backend running command:- npm run dev
+frontend running command:-npm run dev
+
+
 # Example Prompts for AI Chatbot
 
 This document lists example user prompts to test and interact with the AI chatbot backend. Use these prompts as templates to understand the expected input format and common queries.
